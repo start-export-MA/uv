@@ -248,7 +248,7 @@ wcwidth==0.2.13
     # via prompt-toolkit
 werkzeug==3.0.1
     # via tensorboard
-wheel==0.42.0
+wheel==0.46.2
     # via
     #   astunparse
     #   tensorboard
