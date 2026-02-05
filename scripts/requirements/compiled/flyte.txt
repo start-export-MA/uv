@@ -141,7 +141,7 @@ prompt-toolkit==3.0.43
     # via ipython
 proto-plus==1.23.0
     # via google-cloud-bigquery-storage
-protobuf==4.25.1
+protobuf==5.29.6
     # via
     #   google-api-core
     #   google-cloud-bigquery-storage
